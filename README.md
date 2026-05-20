@@ -1,5 +1,9 @@
 # NakedMirror Debug
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Platform iOS 18+](https://img.shields.io/badge/Platform-iOS%2018%2B-lightgrey.svg)](#)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a-Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/squirrelyeye)
+
 A native iOS diagnostic app for the [Naked Labs](https://nakedlabs.com) 3D
 body-scanner mirror. Walks a 16-step BLE/HTTP runbook against the live
 device — discover, connect, enumerate services, subscribe to every state
@@ -176,6 +180,14 @@ Labs cloud is no longer operating; this app talks to a powered-on
 mirror over its standard BLE interface using protocol details derived
 from public-domain APK analysis. Nothing in this repo defeats access
 control, bypasses authentication, or modifies firmware.
+
+## Support this work
+
+If this saved you from throwing your mirror in the trash — or just
+gave you something interesting to read — a coffee keeps the lights
+on for the next abandoned-hardware recovery project.
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/squirrelyeye)
 
 ## License
 
